@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Águas Tranquilas</title>
+  <meta name="description" content="Guia-me mansamente a águas tranquilas — um cantinho de descanso e paz em Cristo." />
+  <meta name="theme-color" content="#FFFBF5" id="themeColorMeta" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Águas Tranquilas" />
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Cabeçalho fixo suave -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-wave" aria-hidden="true">〰️</span>
+        <div>
+          <h1 class="brand-title">Águas Tranquilas</h1>
+          <p class="brand-sub">Salmos 23:2</p>
+        </div>
+      </div>
+      <button id="themeToggle" class="icon-btn" aria-label="Alternar modo claro e escuro" title="Modo claro / escuro">
+        <span id="themeIcon">🌙</span>
+      </button>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="main-content">
+
+      <!-- ================= ABA 1: INÍCIO ================= -->
+      <section id="tab-inicio" class="tab-panel active" aria-label="Início">
+        <div class="greeting-box">
+          <h2 id="greetingTitle" class="serif-title">Olá, meu amor</h2>
+          <p id="greetingSubtitle" class="soft-text">Em Cristo há descanso para a sua alma hoje.</p>
+        </div>
+
+        <!-- Cartão do Dia -->
+        <article class="card card-sunrise">
+          <div class="card-header-row">
+            <span class="pill pill-yellow">✨ Para o seu dia</span>
+            <button id="btnNovoVersiculo" class="text-btn" title="Ver outro versículo">Trocar ↻</button>
+          </div>
+          <blockquote id="dailyVerseText" class="verse-quote"></blockquote>
+          <p id="dailyVerseRef" class="verse-ref"></p>
+          <div class="divider-soft"></div>
+          <p id="dailyChristianQuote" class="christian-quote"></p>
+          <p id="dailyChristianAuthor" class="christian-author"></p>
+        </article>
+
+        <!-- Atalhos rápidos e leves -->
+        <div class="quick-grid">
+          <button class="quick-card quick-pink" data-goto-tab="desacelerar" data-goto-tool="pausa">
+            <span class="quick-emoji">🫧</span>
+            <strong>Dar uma pausa</strong>
+            <small>Respirar devagar</small>
+          </button>
+
+          <a id="homeSpotifyBtn" class="quick-card quick-yellow" href="#" target="_blank" rel="noopener">
+            <span class="quick-emoji">🎵</span>
+            <strong>Nossa Playlist</strong>
+            <small>Abrir no Spotify</small>
+          </a>
+
+          <button class="quick-card quick-cream" data-goto-tab="desacelerar" data-goto-tool="cores">
+            <span class="quick-emoji">🎨</span>
+            <strong>Desacelerar</strong>
+            <small>Joguinhos calmos</small>
+          </button>
+
+          <button id="homeWhatsAppBtn" class="quick-card quick-pink-soft">
+            <span class="quick-emoji">💌</span>
+            <strong>Falar comigo</strong>
+            <small>Mensagem pronta</small>
+          </button>
+        </div>
+
+        <!-- Lembrete Cristocêntrico -->
+        <div class="christ-banner">
+          <p>
+            Você não precisa dar conta de tudo sozinha — e nem eu sou a sua força.
+            <strong>Jesus é o nosso refúgio e o nosso descanso.</strong>
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= ABA 2: DESACELERAR ================= -->
+      <section id="tab-desacelerar" class="tab-panel" aria-label="Desacelerar">
+        <div class="section-head">
+          <h2 class="serif-title">Desacelerar</h2>
+          <p class="soft-text">Sem pressa, sem pontuação. Só um espaço tranquilo para a mente descansar.</p>
+        </div>
+
+        <a id="desacelerarSpotifyLink" class="spotify-strip" href="#" target="_blank" rel="noopener">
+          <span>🎵 Colocar nossa playlist no Spotify de fundo</span>
+          <span class="arrow">↗</span>
+        </a>
+
+        <!-- Seletor de ferramentas calmantes -->
+        <div class="tool-pills" role="tablist">
+          <button class="tool-pill active" data-tool="cores">🎨 Cores</button>
+          <button class="tool-pill" data-tool="luz">✨ Céu de Luz</button>
+          <button class="tool-pill" data-tool="nuvem">☁️ Entregar</button>
+          <button class="tool-pill" data-tool="pausa">🫧 Pausa</button>
+        </div>
+
+        <!-- Ferramenta 1: Harmonia de Cores (Visuoespacial) -->
+        <div id="tool-cores" class="tool-box active">
+          <div class="card">
+            <div class="card-header-row">
+              <div>
+                <h3 class="card-title">Harmonia de Cores</h3>
+                <p class="mini-text">Toque em dois quadrados para trocar de lugar e formar o degradê. Os cantos com bolinha ficam fixos.</p>
+              </div>
+            </div>
+
+            <div id="colorGrid" class="color-grid" aria-label="Quebra-cabeça de cores"></div>
+
+            <div id="colorWinMsg" class="win-banner hidden">
+              💛 Tudo em harmonia. Respira fundo e aproveita essa calma.
+            </div>
+
+            <div class="tool-actions">
+              <button id="btnNovoDegrade" class="btn btn-soft">Novo degradê</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ferramenta 2: Céu de Luz (Fascinação Suave + Escala Pentatônica) -->
+        <div id="tool-luz" class="tool-box">
+          <div class="card">
+            <div class="card-header-row">
+              <div>
+                <h3 class="card-title">Céu de Luz</h3>
+                <p class="mini-text">Toque ou deslize o dedo suavemente. Cada toque cria luz e uma nota calma.</p>
+              </div>
+              <button id="btnToggleSound" class="pill pill-pink" aria-pressed="true">🔊 Som ligado</button>
+            </div>
+
+            <div class="canvas-wrap">
+              <canvas id="lightCanvas"></canvas>
+              <div id="canvasWhisper" class="canvas-whisper"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ferramenta 3: Entregar a Cristo (Desfusão Cognitiva / ACT) -->
+        <div id="tool-nuvem" class="tool-box">
+          <div class="card">
+            <h3 class="card-title">Entregar ao Senhor</h3>
+            <p class="mini-text">
+              “Lancem sobre Ele toda a sua ansiedade, porque Ele tem cuidado de vocês.” (1 Pedro 5:7)<br />
+              Escreva o que está agitando seu coração e solte. Nada do que você escrever aqui fica salvo.
+            </p>
+
+            <div id="cloudStage" class="cloud-stage">
+              <div id="cloudInputWrap">
+                <textarea id="cloudInput" rows="4" placeholder="Escreva aqui o que está pesando na sua mente agora..."></textarea>
+                <button id="btnReleaseCloud" class="btn btn-primary full-width">☁️ Entregar a Cristo</button>
+              </div>
+              <div id="floatingCloud" class="floating-cloud hidden"></div>
+              <div id="cloudPromise" class="cloud-promise hidden">
+                <p id="cloudPromiseText" class="serif-quote"></p>
+                <button id="btnCloudAgain" class="btn btn-soft">Entregar outro pensamento</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ferramenta 4: Pausa (Respiração + Aterramento 5-4-3-2-1) -->
+        <div id="tool-pausa" class="tool-box">
+          <div class="card center-card">
+            <h3 class="card-title">Respirar em Paz</h3>
+            <p class="mini-text">Acompanhe o círculo no seu ritmo. Se quiser, ore junto com a respiração.</p>
+
+            <div class="breath-modes">
+              <button class="chip active" data-breath="478">4-7-8 (Acalmar)</button>
+              <button class="chip" data-breath="4444">4-4-4-4 (Equilibrar)</button>
+            </div>
+
+            <div class="breath-stage">
+              <div id="breathCircle" class="breath-circle">
+                <span id="breathLabel">Pronta?</span>
+                <small id="breathPrayer"></small>
+              </div>
+            </div>
+
+            <button id="btnBreathToggle" class="btn btn-primary">Começar respiração</button>
+          </div>
+
+          <!-- Aterramento 5-4-3-2-1 -->
+          <div class="card">
+            <h3 class="card-title">Voltar para o presente (5-4-3-2-1)</h3>
+            <p class="mini-text">Toque em cada item conforme você for percebendo ao seu redor:</p>
+            <ul id="groundingList" class="grounding-list">
+              <li class="ground-item"><span class="g-num">5</span> <span>Coisas que você consegue <strong>ver</strong> agora</span></li>
+              <li class="ground-item"><span class="g-num">4</span> <span>Coisas que você pode <strong>tocar</strong> (sua roupa, a cadeira, sua pele...)</span></li>
+              <li class="ground-item"><span class="g-num">3</span> <span>Sons que você consegue <strong>ouvir</strong> neste momento</span></li>
+              <li class="ground-item"><span class="g-num">2</span> <span>Cheiros suaves que você consegue <strong>sentir</strong></span></li>
+              <li class="ground-item"><span class="g-num">1</span> <span>Motivo pequeno para <strong>agradecer a Deus</strong> hoje</span></li>
+            </ul>
+            <button id="btnResetGrounding" class="text-btn">Recomeçar lista</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= ABA 3: PALAVRA & FÉ ================= -->
+      <section id="tab-palavra" class="tab-panel" aria-label="Palavra e Fé">
+        <div class="section-head">
+          <h2 class="serif-title">Palavra & Fé</h2>
+          <p class="soft-text">Verdades eternas para ancorar o coração em Jesus.</p>
+        </div>
+
+        <!-- Sentimentos -->
+        <div class="card">
+          <h3 class="card-title">Como está o seu coração agora?</h3>
+          <div id="feelingsChips" class="feelings-chips"></div>
+
+          <div id="feelingResult" class="feeling-result hidden">
+            <h4 id="feelingTitle" class="serif-subtitle"></h4>
+            <div id="feelingVerses" class="feeling-block"></div>
+            <div id="feelingQuotes" class="feeling-block"></div>
+            <div class="prayer-box">
+              <span class="pill pill-yellow">🙏 Pequena oração</span>
+              <p id="feelingPrayer"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Playlist de Louvores -->
+        <a id="worshipSpotifyCard" class="card card-spotify-worship" href="#" target="_blank" rel="noopener">
+          <div class="worship-row">
+            <span class="worship-icon">🎶</span>
+            <div>
+              <strong>Nossos Louvores no Spotify</strong>
+              <p class="mini-text">Músicas para acalmar a alma e lembrar da graça de Deus</p>
+            </div>
+            <span class="arrow">↗</span>
+          </div>
+        </a>
+
+        <!-- Pregações (YouTube e Spotify) -->
+        <div class="card">
+          <h3 class="card-title">Pregações & Mensagens</h3>
+          <p class="mini-text">Escolhidas com carinho para edificar sua semana — sem distrações.</p>
+          <div id="sermonsList" class="sermons-list"></div>
+        </div>
+
+        <!-- Tesouro de Frases Cristãs -->
+        <div class="card">
+          <div class="card-header-row">
+            <h3 class="card-title">Palavras que fortalecem</h3>
+            <button id="btnMoreQuotes" class="text-btn">Ver todas</button>
+          </div>
+          <div id="quotesShowcase" class="quotes-list"></div>
+        </div>
+      </section>
+
+      <!-- ================= ABA 4: NÓS & MEU DIÁRIO ================= -->
+      <section id="tab-nos" class="tab-panel" aria-label="Nós e Meu Diário">
+        <div class="subtab-bar">
+          <button class="subtab-btn active" data-subtab="nos">💛 De mim para você</button>
+          <button class="subtab-btn" data-subtab="diario">🔒 Meu Diário</button>
+        </div>
+
+        <!-- Sub-aba A: De mim para você -->
+        <div id="subtab-nos" class="subtab-panel active">
+          <!-- Botões rápidos de WhatsApp -->
+          <div class="card card-sunrise">
+            <h3 class="card-title">Falar comigo no WhatsApp</h3>
+            <p class="mini-text">Se não quiser pensar no que escrever, é só tocar e enviar:</p>
+            <div id="whatsappButtons" class="wa-list"></div>
+          </div>
+
+          <!-- Cartinhas -->
+          <div class="card">
+            <h3 class="card-title">Cartinhas para você</h3>
+            <p class="mini-text">Abra sempre que quiser lembrar do quanto você é amada.</p>
+            <div id="lettersList" class="letters-grid"></div>
+          </div>
+
+          <!-- Áudios -->
+          <div class="card">
+            <h3 class="card-title">Minha voz para você</h3>
+            <p class="mini-text">Áudios curtinhos que gravei com carinho.</p>
+            <div id="audiosList" class="audios-list"></div>
+          </div>
+
+          <!-- Fotos / Lembranças -->
+          <div class="card">
+            <h3 class="card-title">Nossas lembranças</h3>
+            <div id="photosList" class="photos-grid"></div>
+          </div>
+        </div>
+
+        <!-- Sub-aba B: Meu Diário & Gratidão (100% privado local) -->
+        <div id="subtab-diario" class="subtab-panel">
+          <div class="privacy-note">
+            <span>🔒</span>
+            <p>
+              <strong>Este espaço é só seu e de Deus.</strong> Tudo o que você escrever aqui fica salvo
+              <em>apenas na memória do seu celular</em> — nem eu consigo ler.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3 class="card-title">Novo registro</h3>
+            <div class="diary-tags">
+              <button class="chip active" data-dtag="Gratidão 🌻">Gratidão 🌻</button>
+              <button class="chip" data-dtag="Desabafo ☁️">Desabafo ☁️</button>
+              <button class="chip" data-dtag="Para a terapia 📝">Para a terapia 📝</button>
+            </div>
+            <textarea id="diaryInput" rows="4" placeholder="Escreva livremente... uma coisa boa de hoje, uma oração ou algo que você quer conversar na terapia."></textarea>
+            <button id="btnSaveDiary" class="btn btn-primary full-width">Salvar no meu celular</button>
+          </div>
+
+          <div class="card">
+            <div class="card-header-row">
+              <h3 class="card-title">Meus registros</h3>
+              <span id="diaryCount" class="mini-text">0 registros</span>
+            </div>
+            <div id="diaryList" class="diary-list"></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Barra de navegação inferior -->
+    <nav class="bottom-nav" aria-label="Navegação principal">
+      <button class="nav-btn active" data-tab="inicio">
+        <span class="nav-icon">☀️</span>
+        <span>Início</span>
+      </button>
+      <button class="nav-btn" data-tab="desacelerar">
+        <span class="nav-icon">✨</span>
+        <span>Desacelerar</span>
+      </button>
+      <button class="nav-btn" data-tab="palavra">
+        <span class="nav-icon">📖</span>
+        <span>Palavra</span>
+      </button>
+      <button class="nav-btn" data-tab="nos">
+        <span class="nav-icon">💛</span>
+        <span>Nós</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Modal genérico para Cartinhas e WhatsApp rápido -->
+  <div id="modalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button id="modalClose" class="modal-close" aria-label="Fechar">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Ordem importante: primeiro o seu conteúdo, depois o motor do app -->
+  <script src="./conteudo.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
