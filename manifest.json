@@ -1,0 +1,19 @@
+{
+  "name": "Águas Tranquilas",
+  "short_name": "Águas Tranquilas",
+  "description": "Guia-me mansamente a águas tranquilas — descanso e paz em Cristo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFBF5",
+  "theme_color": "#FFFBF5",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
