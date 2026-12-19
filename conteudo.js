@@ -347,10 +347,23 @@ const CONTEUDO = {
   ],
 
   // 10. FOTOS DE VOCÊS
-  // Suba fotos dentro de uma pasta chamada "fotos" no GitHub
-  // e coloque o caminho como "./fotos/foto1.jpg"
   fotos: [
-    // Exemplo de como adicionar quando subir suas fotos:
-    // { imagem: "./fotos/foto1.jpg", legenda: "Um dos meus dias favoritos com você 💛" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.18 PM.jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.19 PM (1).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.19 PM (2).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.19 PM (3).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.19 PM (4).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.19 PM (5).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.19 PM.jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.20 PM (1).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.20 PM (2).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.20 PM (3).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.20 PM (4).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.20 PM (5).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.20 PM (6).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.20 PM (7).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.20 PM.jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.21 PM (1).jpeg", legenda: "" },
+    { imagem: "./fotos/WhatsApp Image 2026-12-18 at 11.04.21 PM.jpeg", legenda: "" },
   ],
 };
