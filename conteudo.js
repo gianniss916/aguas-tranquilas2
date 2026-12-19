@@ -8,11 +8,11 @@ const CONTEUDO = {
   // 1. CONFIGURAÇÕES PESSOAIS
   config: {
     apelidoDela: "meu amor", // Aparece em "Bom dia, meu amor"
-    seuWhatsApp: "5511999999999", // Coloque 55 + DDD + número (só números)
+    seuWhatsApp: "5541999892803", // Coloque 55 + DDD + número (só números)
 
     // Cole os links das playlists de vocês no Spotify:
-    playlistNossaSpotify: "https://open.spotify.com/",
-    playlistLouvoresSpotify: "https://open.spotify.com/",
+    playlistNossaSpotify: "https://open.spotify.com/playlist/4TxLTfQD9u4Rx3FiW8G200?si=7836781fd50246cd",
+    playlistLouvoresSpotify: "https://open.spotify.com/playlist/4TxLTfQD9u4Rx3FiW8G200?si=7836781fd50246cd",
   },
 
   // 2. BOTÕES RÁPIDOS DE WHATSAPP (Já abrem com a mensagem escrita!)
@@ -309,13 +309,13 @@ const CONTEUDO = {
       titulo: "Como vencer a ansiedade à luz da Bíblia",
       pregador: "Substitua pelo seu link favorito",
       tipo: "youtube",
-      url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ", // <-- Troque pelo link real de uma pregação que vocês amam!
+      url: "https://youtu.be/NFLrGNwUylA?si=oBF1ekpcJSlYPqEh", // <-- Troque pelo link real de uma pregação que vocês amam!
     },
     {
       titulo: "Descansando nas promessas de Cristo",
       pregador: "Episódio no Spotify (Exemplo)",
       tipo: "spotify",
-      url: "https://open.spotify.com/", // <-- Troque pelo link de um episódio do Spotify
+      url: "https://open.spotify.com/episode/30FVFAquloMounODL8f7Rg?si=2315f58146e74668", // <-- Troque pelo link de um episódio do Spotify
     },
   ],
 
@@ -325,13 +325,13 @@ const CONTEUDO = {
       titulo: "Para lembrar hoje",
       emoji: "💌",
       texto:
-        "Meu amor,\n\nEu fiz este cantinho pensando em você, mas principalmente para te lembrar que você nunca caminha sozinha. Nos dias leves e nos dias em que a mente acelera, Cristo continua segurando a sua mão com paciência e graça.\n\nEu te amo muito e estou sempre aqui para caminhar ao seu lado. Respira fundo, vai no seu tempo.\n\nCom todo o meu amor.",
+        "Oi vidinha, eu fiz esse app pra te lembrar que você é amada e que não há de ter medo, Jesus já venceu todas as batalhas de nossa vida, e não há mais do que se preocupar.",
     },
     {
       titulo: "Quando o dia parecer pesado",
       emoji: "🌤️",
       texto:
-        "Oi, amor.\n\nSe hoje o dia estiver meio cinza ou cansativo, não se cobre tanto. Você não precisa ser forte o tempo inteiro — Deus já conhece o seu limite e te ama exatamente assim.\n\nSe quiser, me manda uma mensagem agora ou coloca nossa playlist para tocar. Um passo de cada vez. Amo você!",
+        "Oi meu amor, se você tá se sentindo mal nesse momento, saiba que Jesus está olhando pra ti bem agora e orando pelo teu bem, é só um momento, vai passar, e um dia as suas lágrimas vão ser enxugadas por Ele próprio, porque não haverá mais motivo para tristeza.",
     },
   ],
 
